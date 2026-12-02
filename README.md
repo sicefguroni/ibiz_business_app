@@ -1,30 +1,41 @@
-✨ Welcome to iBiz
-Your smart companion for launching a business the right way.
+# iBiz
 
-At iBiz, we believe great businesses begin with thoughtful planning — and we're here to make that process simple, empowering, and accessible for women entrepreneurs like you.
+A web app that helps entrepreneurs turn a business idea into a feasibility report and a business plan, and browse curated startup guides, trainings, funding information, and a community board.
 
+Live site: [ibizgen.vercel.app](https://ibizgen.vercel.app)
 
-💡 Got a Business Idea?
-We’ll help you refine it, analyze it, and turn it into a reality.
+This is a collaborative project. Contributors include [@sicefguroni](https://github.com/sicefguroni), [@4Chronosx](https://github.com/4Chronosx), [@jaeee2428](https://github.com/jaeee2428), and [@Leh0000](https://github.com/Leh0000).
 
+## What it does
 
-✅ Describe your idea in plain terms
+- Walk through a business idea in plain language (what you offer, who it is for, and pricing)
+- Generate a feasibility report covering product, market, organization, and finances
+- Produce a downloadable business plan (PDF)
+- Browse startup guides, trainings, loan and funding information, and a community feed, curated from public agencies and NGOs
 
-✅ Instantly get a feasibility report — covering product, market, organization, and finances
+## Stack
 
-✅ Generate a professional business plan with just one click
+- Frontend: Vite, React 18, React Router, Tailwind CSS, MUI
+- Backend: Express, OpenAI API (`gpt-4o` for plan generation)
+- PDF: jsPDF
 
+## Run locally
 
-📚 Need Help Along the Way?
-Our Startup Guides are packed with handpicked:
+You need Node.js 18 or newer.
 
-✅Verified trainings
+```bash
+npm install
+```
 
-✅Legal checklists
+Create a `.env` file in the project root with your OpenAI API key:
 
-✅Government funding opportunities
+```bash
+OPENAI_API_KEY=your_openai_api_key
+```
 
-All curated from trusted national agencies and NGOs.
+Then run the Vite frontend and the Express server in two terminals:
 
-👩‍💼 You’re Not Alone
-Build your network in the iBiz Community, where like-minded women entrepreneurs share their insights, resources, and stories. Grow with others who get you.
+```bash
+npm run dev          # frontend, usually http://localhost:5173
+npm run dev:server   # Express backend
+```
